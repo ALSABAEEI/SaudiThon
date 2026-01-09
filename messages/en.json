@@ -1,0 +1,246 @@
+{
+  "common": {
+    "home": "Home",
+    "hackathons": "Hackathons",
+    "about": "About",
+    "contact": "Contact",
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "signOut": "Sign Out",
+    "dashboard": "Dashboard",
+    "admin": "Admin",
+    "search": "Search",
+    "filter": "Filter",
+    "loading": "Loading...",
+    "noResults": "No results found",
+    "viewAll": "View All",
+    "browseAll": "Browse All",
+    "learnMore": "Learn More",
+    "apply": "Apply Now",
+    "register": "Register",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "submit": "Submit",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "all": "All",
+    "free": "Free",
+    "paid": "Paid",
+    "online": "Online",
+    "inPerson": "In-Person",
+    "hybrid": "Hybrid"
+  },
+  "home": {
+    "hero": {
+      "title": "Discover & Join the Best Hackathons in Saudi Arabia",
+      "subtitle": "Find hackathons that match your skills and interests. Connect with innovators, build amazing projects, and win prizes.",
+      "cta": "Browse Hackathons",
+      "secondaryCta": "Host a Hackathon"
+    },
+    "featured": {
+      "title": "Featured Hackathons",
+      "subtitle": "Hand-picked hackathons you don't want to miss",
+      "viewAll": "View All Hackathons"
+    },
+    "upcoming": {
+      "title": "Upcoming Hackathons",
+      "subtitle": "Don't miss the registration deadline",
+      "empty": "No upcoming hackathons at the moment."
+    },
+    "categories": {
+      "title": "Browse by Category",
+      "subtitle": "Find hackathons in your area of interest"
+    },
+    "stats": {
+      "hackathons": "Active Hackathons",
+      "organizations": "Verified Organizations",
+      "categories": "Categories",
+      "participants": "Participants"
+    },
+    "cta": {
+      "title": "Ready to Host Your Own Hackathon?",
+      "subtitle": "Join leading organizations in Saudi Arabia who trust SaudiThon to manage and promote their hackathons.",
+      "button": "Get Started Free"
+    },
+    "howItWorks": {
+      "title": "How It Works",
+      "subtitle": "Join a hackathon in three simple steps",
+      "step1": {
+        "title": "Discover",
+        "description": "Browse hackathons by category, location, or skill level"
+      },
+      "step2": {
+        "title": "Register",
+        "description": "Sign up for hackathons that match your interests"
+      },
+      "step3": {
+        "title": "Compete & Win",
+        "description": "Build amazing projects and win exciting prizes"
+      }
+    }
+  },
+  "hackathons": {
+    "title": "Hackathons",
+    "subtitle": "Discover innovation challenges across Saudi Arabia",
+    "filters": {
+      "search": "Search hackathons...",
+      "category": "Category",
+      "format": "Format",
+      "level": "Level",
+      "status": "Status",
+      "city": "City",
+      "allCategories": "All Categories",
+      "allFormats": "All Formats",
+      "allLevels": "All Levels",
+      "allCities": "All Cities",
+      "clearFilters": "Clear Filters"
+    },
+    "card": {
+      "deadline": "Application Deadline",
+      "participants": "participants",
+      "prize": "Prize Pool",
+      "organizedBy": "Organized by",
+      "viewDetails": "View Details",
+      "applyNow": "Apply Now",
+      "closed": "Closed",
+      "featured": "Featured",
+      "verified": "Verified"
+    },
+    "details": {
+      "about": "About",
+      "schedule": "Schedule",
+      "prizes": "Prizes",
+      "requirements": "Requirements",
+      "eligibility": "Eligibility",
+      "contact": "Contact",
+      "location": "Location",
+      "startDate": "Start Date",
+      "endDate": "End Date",
+      "registrationDeadline": "Registration Deadline",
+      "teamSize": "Team Size",
+      "share": "Share",
+      "bookmark": "Bookmark"
+    },
+    "levels": {
+      "beginner": "Beginner",
+      "intermediate": "Intermediate",
+      "advanced": "Advanced",
+      "all": "All Levels"
+    },
+    "status": {
+      "upcoming": "Upcoming",
+      "ongoing": "Ongoing",
+      "completed": "Completed",
+      "draft": "Draft"
+    }
+  },
+  "about": {
+    "title": "About SaudiThon",
+    "subtitle": "Empowering Innovation in Saudi Arabia",
+    "mission": {
+      "title": "Our Mission",
+      "description": "SaudiThon is dedicated to fostering innovation and connecting talented individuals with exciting hackathon opportunities across the Kingdom of Saudi Arabia."
+    },
+    "vision": {
+      "title": "Our Vision",
+      "description": "To be the leading platform for hackathons in Saudi Arabia, supporting the Kingdom's Vision 2030 by nurturing tech talent and driving digital transformation."
+    },
+    "features": {
+      "discover": {
+        "title": "Discover",
+        "description": "Find hackathons that match your skills and interests"
+      },
+      "connect": {
+        "title": "Connect",
+        "description": "Network with like-minded innovators and organizations"
+      },
+      "compete": {
+        "title": "Compete",
+        "description": "Showcase your skills and win exciting prizes"
+      },
+      "grow": {
+        "title": "Grow",
+        "description": "Learn new technologies and advance your career"
+      }
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We'd love to hear from you",
+    "form": {
+      "name": "Your Name",
+      "email": "Email Address",
+      "subject": "Subject",
+      "message": "Message",
+      "send": "Send Message"
+    },
+    "info": {
+      "email": "Email",
+      "phone": "Phone",
+      "address": "Address",
+      "hours": "Working Hours"
+    }
+  },
+  "auth": {
+    "signIn": {
+      "title": "Sign In",
+      "subtitle": "Welcome back! Please sign in to continue",
+      "email": "Email",
+      "password": "Password",
+      "rememberMe": "Remember me",
+      "forgotPassword": "Forgot password?",
+      "noAccount": "Don't have an account?",
+      "createAccount": "Create one"
+    },
+    "signUp": {
+      "title": "Create Account",
+      "subtitle": "Join SaudiThon today",
+      "name": "Full Name",
+      "email": "Email",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "agreeTerms": "I agree to the Terms of Service and Privacy Policy",
+      "haveAccount": "Already have an account?",
+      "signIn": "Sign in"
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome back",
+    "overview": "Overview",
+    "hackathons": "My Hackathons",
+    "team": "Team",
+    "settings": "Settings",
+    "stats": {
+      "totalHackathons": "Total Hackathons",
+      "totalViews": "Total Views",
+      "totalBookmarks": "Total Bookmarks",
+      "activeHackathons": "Active Hackathons"
+    }
+  },
+  "footer": {
+    "description": "Discover hackathons and tech competitions across Saudi Arabia and the GCC region.",
+    "platform": "Platform",
+    "quickLinks": "Quick Links",
+    "resources": "Resources",
+    "legal": "Legal",
+    "links": {
+      "browseHackathons": "Browse Hackathons",
+      "organizations": "Organizations",
+      "submitHackathon": "Submit a Hackathon",
+      "aboutUs": "About Us",
+      "blog": "Blog",
+      "faq": "FAQ",
+      "contactUs": "Contact",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service"
+    },
+    "copyright": "All rights reserved",
+    "madeWith": "Made with",
+    "inSaudi": "in Saudi Arabia"
+  }
+}

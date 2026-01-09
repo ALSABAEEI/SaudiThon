@@ -1,0 +1,6 @@
+export { hackathonService } from './hackathon.service'
+export { organizationService } from './organization.service'
+export { userService } from './user.service'
+export { bookmarkService } from './bookmark.service'
+export { categoryService, tagService } from './category.service'
+export { emailService } from './email.service'
